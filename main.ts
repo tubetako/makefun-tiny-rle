@@ -1,4 +1,5 @@
-// Tiny RLE: run-length encode, fewest bytes.
+// Tiny RLE: run-length encode capital lines, fewest bytes wins.
+// Gate: reads /input/<id>.in, writes /output/<id>.out, count first.
 const fs=require('fs'),f=fs.readdirSync('/input')[0];
 fs.mkdirSync('/output',{recursive:true});
 fs.writeFileSync('/output/'+f.slice(0,-3)+'.out',
